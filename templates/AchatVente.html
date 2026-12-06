@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monzauto</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="shortcut icon" href="{{ url_for('static', filename='images/monzauto.png') }}">
+</head>
+
+
+
+<body>
+    <header>
+        <div id="title" >
+            <h1 style="position: relative; top: 10px;"> Monzauto</h1>
+        </div>
+    </header>
+
+    <main>
+    <main>
+        <section id ="chapters">
+            <div id="chapterAV">
+                <table id="chapterlink">
+                    <td>
+                        <a href="/">
+                            <div style="height: 100%;width: 100%;"></div>
+                        </a>
+                    </td>
+
+                    <td>
+                        <a href="/AchatVente">
+                            <div style="height: 100%;width: 100%;"></div>
+                        </a>
+                    </td>
+                </table>
+            </div>
+            
+        </section>
+
+        <br><br>
+        <section id="ids">
+            <input type="text" id="pseudo">
+            <label for="pseudo" style="font-weight: bold;"> pseudo </label>
+            <br>
+            <input type="password" id="password">
+            <label for="password"> mot de passe </label>
+        </section>
+        <br><br>
+
+        <section id="achat">
+            <input type="text" id="animachat">
+            <label for="animachat" style="font-weight: bold;"> animal à acheter </label>
+
+            <input type="number" id="malenum" value="0" min="0" max="1000">
+            <label for="malenum" style="font-weight: bold;"> nombre de mâles </label>
+            
+            <input type="number" id="femalenum" value="0" min="0" max="1000">
+            <label for="femalenum" style="font-weight: bold;"> nombre de femelles </label>
+
+        </section>
+
+        <br><br>
+
+        <label for="navig">Navigateur à utiliser  </label>
+        <select name="navig" id="navigselect">
+            <option value="chrome">Chrome</option>
+            <option value="edge">Edge</option>
+            <option value="firefox">Firefox</option>
+        </select>
+
+        <br><br><br>
+
+        <button id="btn"> Lancer </button>
+
+        <br><br><br><br><br>
+
+
+
+
+    </main>
+</body>
+
+<script src="{{ url_for('static', filename='scriptAV.js') }}"></script>
+
+</html>
